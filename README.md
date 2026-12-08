@@ -18,6 +18,7 @@ AI Product Builder, разработчик Telegram-ботов, веб-прил�
 | [brigadirfound.ru](https://github.com/brigadirfound/brigadirfound.ru) | Личный сайт-портфолио и коммерческие страницы услуг со статическим SEO-пререндером 18 маршрутов, JSON-LD, WebGL-фоном и автодеплоем на GitHub Pages. | TypeScript, React, Vite, Tailwind CSS, GitHub Actions |
 | [ghostfire](https://github.com/brigadirfound/ghostfire) | Браузерный воксельный FPS 1v1 против записи реального игрока-призрака, 6 пушек, процедурный звук Web Audio и встроенный редактор карт и скинов. [Играть](https://brigadirfound.github.io/ghostfire/) | JavaScript, Three.js, WebGL, Web Audio API |
 | [games](https://github.com/brigadirfound/games) | Витрина 5 играбельных браузерных и 3D-игр (`Not a Sound`, `Ghostfire`, `Gaff Ice Duel`, `Autopark`, `S.T.A.`) на GitHub Pages. [Открыть](https://brigadirfound.github.io/games/) | Three.js, Phaser 3, JavaScript, WebGL |
+| [yt-digest](https://github.com/brigadirfound/yt-digest) | CLI-утилита для массовой выгрузки расшифровок YouTube по ссылкам и поисковым запросам с фильтром просмотров и таймкодами для LLM-ресёрча. | Python, requests, YouTube Transcript API, unittest |
 
 ## Основной стек
 
