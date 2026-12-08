@@ -1,0 +1,27 @@
+# Максим (Макс Бригадир)
+
+AI Product Builder, разработчик Telegram-ботов, веб-приложений и автоматизации на LLM. В веб-разработке с 2016 года.
+
+Проектирую и довожу до продакшена цифровые продукты: подписочные Telegram-сервисы с биллингом и трекингом, LLM-агенты с tool calling, сайты со статическим SEO, кросспостинг-боты, парсеры, медиа-пайплайны и браузерные 3D-игры.
+
+- Портфолио: [brigadirfound.ru](https://brigadirfound.ru)
+- Игры в браузере: [brigadirfound.github.io/games](https://brigadirfound.github.io/games/)
+- Telegram: [@brigadirfound](https://t.me/brigadirfound)
+- Email: brigadirfound@gmail.com
+
+## Избранные публичные проекты
+
+| Репозиторий | Что внутри | Стек |
+| --- | --- | --- |
+| [personal-assistant-bot](https://github.com/brigadirfound/personal-assistant-bot) | Личный Telegram AI-ассистент: задачи, напоминания, дневник, голосовой ввод через Groq Whisper, tool calling с подтверждением действий и fallback-провайдерами. **103 офлайн-автотеста**. | Python (stdlib only), SQLite, OpenAI-совместимый API, unittest |
+| [tg-max-bot](https://github.com/brigadirfound/tg-max-bot) | Кросспостинг из Telegram-канала в MAX: альбомы, HTML-разметка, кнопки-ссылки, фильтр маркированной рекламы по `erid`, защита от дублей и systemd. **47 автотестов**. | Node.js 22, grammY, MAX Bot API, `node:test` |
+| [brigadirfound.ru](https://github.com/brigadirfound/brigadirfound.ru) | Личный сайт-портфолио и коммерческие страницы услуг со статическим SEO-пререндером 18 маршрутов, JSON-LD, WebGL-фоном и автодеплоем на GitHub Pages. | TypeScript, React, Vite, Tailwind CSS, GitHub Actions |
+| [ghostfire](https://github.com/brigadirfound/ghostfire) | Браузерный воксельный FPS 1v1 против записи реального игрока-призрака, 6 пушек, процедурный звук Web Audio и встроенный редактор карт и скинов. [Играть](https://brigadirfound.github.io/ghostfire/) | JavaScript, Three.js, WebGL, Web Audio API |
+| [games](https://github.com/brigadirfound/games) | Витрина 5 играбельных браузерных и 3D-игр (`Not a Sound`, `Ghostfire`, `Gaff Ice Duel`, `Autopark`, `S.T.A.`) на GitHub Pages. [Открыть](https://brigadirfound.github.io/games/) | Three.js, Phaser 3, JavaScript, WebGL |
+
+## Основной стек
+
+- **Backend и боты:** Python, Node.js / TypeScript, Telegram Bot API, grammY, SQLite, Linux / systemd / nginx, `unittest` / `node:test`
+- **LLM и автоматизация:** OpenAI / Claude API, Tool Calling, Groq Whisper, fallback-цепочки моделей, RSS и веб-парсинг, n8n
+- **Frontend и 3D:** React, Vite, Tailwind CSS, Three.js, Phaser 3, Godot, Web Audio API
+- **Медиа и рост:** AI-видео и графика через API, ffmpeg, YouTube Shorts (428K просмотров за 28 дней), GetCourse, сквозной трекинг трафика
